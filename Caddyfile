@@ -1,0 +1,16 @@
+https://localhost {
+     # Group all backend routes together
+     @backend {
+         path /api/* /login/* /oauth2/* /logout
+     }
+
+     # Proxy all backend routes to the secure Spring Boot server
+     reverse_proxy @backend https://localhost:8443 {
+         transport http {
+             tls_insecure_skip_verify
+         }
+     }
+
+     # Proxy all other requests to the Flutter frontend
+     reverse_proxy http://localhost:3000
+}

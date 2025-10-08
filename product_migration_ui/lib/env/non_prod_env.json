@@ -1,0 +1,11 @@
+{
+    "isDebug": true,
+    "baseUrl": "https://qa.papajohns.com",
+    "basicAuth": "Devu$er1:@kamaipa$$w0rd",
+    "basicMappingAuth": "android:f48a280e-bd70-48f8-9f9c-e4adfe8d1335",
+    "appDynamicsAppKey": "AD-AAB-ADY-MCK",
+    "appDynamicsCollectorURL": "https://col.eum-appdynamics.com",
+    "appDynamicsScreenshotURL": "https://image.eum-appdynamics.com",
+    "googlePayPublicKey": "BBODhQpXuYVqacd5ucqljtzCPSpiiTRxrdcMn1nxuqp0riAqnpxmVCgIbo0Q5Z8uhN5EKdXWgd7nha0cIMwsUIo=",
+    "applePayMerchantIdentifier": "merchant.com.papajohns.qa"
+}

@@ -1,0 +1,1062 @@
+{
+    "@@locale": "en",
+    "defaultErrorTitle": "Error",
+    "papaJohns": "Papa Johns",
+    "home": "Home",
+    "menu": "Menu",
+    "deals": "Deals",
+    "rewards": "Rewards",
+    "cart": "Cart",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password",
+    "logIn": "Log In",
+    "createAccount": "Create Account",
+    "createAnAccount": "Create an Account",
+    "welcome": "Welcome",
+    "delivery": "Delivery",
+    "carryout": "Carryout",
+    "createAccountSmsConsentForUS": "US residents\n\nI agree to receive auto-dialed text messages at the mobile phone number I entered above from and on behalf of Papa Johns, including marketing offers. Consent is not required and is not a condition for purchase. By checking this box, I am providing my digital signature. Message and data rates may apply. 6 message per month. To opt out, text STOP to {smsShortCodeNumber} (confirmation will be sent); for help, text HELP to {smsShortCodeNumber}. Available only in the U.S.",
+    "@createAccountSmsConsentForUS": {
+        "placeholders": {
+            "smsShortCodeNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "deliveryHours": "Delivery Hours",
+    "carryoutHours": "Carryout Hours",
+    "primaryAddress": "Primary Address",
+    "unavailable": "Unavailable",
+    "directions": "Directions",
+    "getDirections": "Get Directions",
+    "carryoutFromThisStore": "Carryout from this Store",
+    "viewMenu": "View Menu",
+    "searchType": "Search Residence/Business/Hotel",
+    "zipCode": "Zip Code",
+    "postalCode": "Postal Code",
+    "zipCodePostalCode": "Zip Code/Postal Code",
+    "zip": "Zip",
+    "deliverTo": "Deliver to",
+    "address": "Address",
+    "addressComplement": "APT/Suite/Floor",
+    "city": "City",
+    "state": "State",
+    "province": "Province",
+    "country": "Country",
+    "chooseCountry": "Choose Country",
+    "deliverToThisLocation": "Deliver to this location",
+    "tellUsAboutYourself": "Tell us about yourself",
+    "createPassword": "Create Password",
+    "continueWord": "Continue",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "invalidEmail": "Invalid Email",
+    "receiveEmailAndAlerts": "Receive email offers and alerts",
+    "receiveTextAndAlerts": "Receive text offers and alerts",
+    "phone": "Phone",
+    "phoneNumber": "Phone Number",
+    "invalidPhone": "Invalid Phone Number",
+    "order": "Order",
+    "orderItems": "Order Items",
+    "orders": "Orders",
+    "orderHistory": "Order History",
+    "subtotal": "Subtotal",
+    "orderTotal": "Order Total",
+    "tax": "Tax",
+    "tip": "Tip",
+    "qty": "Qty",
+    "add": "Add",
+    "guestInformation": "Guest Information",
+    "choose": "Choose",
+    "paymentMethod": "Payment Method",
+    "selectPaymentMethod": "Select a Payment Method",
+    "placeOrder": "Place Order",
+    "save": "Save",
+    "almostDone": "You're Almost Done!",
+    "guestInstructions": "To continue checkout as guest, we first need to confirm your contact information.",
+    "size": "Size",
+    "crust": "Crust",
+    "cut": "Cut",
+    "crustType": "Crust Type",
+    "flavor": "Flavor",
+    "addToOrder": "Add to order",
+    "addToDeal": "Add to deal",
+    "addPayment": "Add Payment",
+    "addCardInformation": "Add Card Information",
+    "cardInformation": "Card Information",
+    "expiryHint": "MM/YY",
+    "addCard": "Add Card",
+    "updateCard": "Update Card",
+    "cardNumber": "Card Number",
+    "nameOnCard": "Name on Card",
+    "expiresMonthYear": "Expires MM/YY",
+    "cvv": "CVV",
+    "orderComplete": "Order Complete",
+    "overview": "Overview",
+    "orderDetails": "Order Details",
+    "numberOfItems": "{count, plural, =0 {No items} =1 {{count} item} other {{count} items}}",
+    "@numberOfItems": {
+        "description": "Items",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "theresNothingHere": "There's nothing here yet.\nWhy not start with a pizza?",
+    "goToMenu": "Go to the menu",
+    "requiredField": "This field is required",
+    "invalidField": "Invalid {field}",
+    "@invalidField": {
+        "placeholders": {
+            "field": {
+                "type": "String"
+            }
+        }
+    },
+    "expirationDate": "Expiration Date",
+    "defaultAppError": "Looks like there's an issue. Please check your connection & try again.",
+    "addToFavorites": "Add to Favorites",
+    "topping": "Topping",
+    "toppings": "Toppings",
+    "instructions": "Instructions",
+    "sauce": "Sauce",
+    "crustFlavor": "Crust Flavor",
+    "couldReceivePointsDisclaimer": "You could've received reward points",
+    "createAccountToEarn": "Create an account and earn Papa Reward points toward Papa Dough to earn free food on your next order!",
+    "payment": "Payment",
+    "general": "General",
+    "debug": "Debug",
+    "platform": "Platform",
+    "packageName": "Package Name",
+    "version": "Version",
+    "buildNumber": "Build Number",
+    "customerId": "Customer ID",
+    "guest": "Guest",
+    "deviceIdentifier": "Device Identifier",
+    "fcmPushToken": "FCM Push Token",
+    "apnsToken": "APNS Token",
+    "timestamp": "Timestamp",
+    "httpInspector": "HTTP Inspector",
+    "analyticsInspector": "Analytics Inspector",
+    "clearAppData": "Clear App Data",
+    "featureFlags": "Feature Flags",
+    "remoteConfigurations": "Remote Configurations",
+    "turnOnLocationForBenefits": "Turn on your Location -\nGet More Benefits.",
+    "checkInFaster": "Check in faster with Drive-up Pickup",
+    "findClosestStore": "Find the closest store to you",
+    "turnOnLocationToImproveExperience": "Turn your location on for the best Papa Johns app experience",
+    "noThanks": "No thanks",
+    "yesPlease": "Yes please!",
+    "turnOnNotificationsAndDontMissAThing": "Turn on notifications and don't miss a thing.",
+    "enablePushNotifications": "Enable push notifications for Papa Track & exclusive deals",
+    "signMeUp": "Sign me up!",
+    "yourOrderIsInTheOven": "Your order is in the oven!",
+    "goodNews": "Good News!",
+    "yourOrderIsInTheWay": "Your order from Papa Johns is on its way!",
+    "yourOrderWillBeDeliveredSoon": "Your order will be delivered soon!",
+    "seeALiveMap": "See a live map of your driver here.",
+    "freeContentNotification": "A FREE bread side is waiting for you! Check out your rewards section!",
+    "now": "now",
+    "darkMode": "Dark Mode",
+    "on": "On",
+    "off": "Off",
+    "system": "System",
+    "about": "About",
+    "legal": "Legal",
+    "pointsLabel": "Points",
+    "points": "{count, plural, =0 {No points} =1 {{count} point} other {{count} points}}",
+    "@points": {
+        "description": "Points",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "10"
+            }
+        }
+    },
+    "joinNow": "Join Now",
+    "trademarkPapaDough": "Papa Dough®",
+    "papaDough": "Papa Dough",
+    "discount": "Discount",
+    "selectPapaDoughAmount": "Select Papa Dough Amount",
+    "customAmount": "Custom Amount",
+    "enterCustomAmount": "Enter Custom Amount",
+    "better": "Better",
+    "withEveryBite": "With Every Bite!",
+    "deliveryEmptyStoreMessage": "The address you selected is outside our delivery service area. To continue, please choose a carryout location.",
+    "warning": "Warning",
+    "rewardsTerms": "Rewards Terms",
+    "selectCountry": "Select Country",
+    "saved": "Saved",
+    "nearby": "Nearby",
+    "turnOnLocation": "Turn on Location",
+    "loginForFastCheckout": "Log in to save your address for faster checkout",
+    "addressType": "Address Type",
+    "results": "Results",
+    "residenceBusinessHotel": "Residence/Business/Hotel",
+    "university": "University",
+    "military": "Military",
+    "campus": "Campus",
+    "building": "Building",
+    "room": "Room",
+    "dontSeeYourCampus": "Don't see your campus?",
+    "suggestItHere": "Suggest it here!",
+    "selectStateOrProvince": "Select State or Province",
+    "chooseCampus": "Choose a Campus",
+    "chooseBase": "Choose a Base",
+    "dormBuilding": "Dorm/Building",
+    "suggestCampus": "Suggest Campus",
+    "send": "Send",
+    "additionalInformation": "Additional information",
+    "success": "Success",
+    "thankYouSubmittingLocation": "Thank you for submitting your location!",
+    "edit": "Edit",
+    "remove": "Remove",
+    "replace": "Replace",
+    "removeAll": "Remove All",
+    "notifications": "Notifications",
+    "payments": "Payments",
+    "addressesAndStores": "Addresses & Stores",
+    "updateCarryoutInfo": "Update Carryout Info",
+    "updateDeliveryInfo": "Update Delivery Info",
+    "changePassword": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "passwordUpdated": "Password updated successfully",
+    "logOutOfAccount": "Log out of account",
+    "expires": "Expires",
+    "failedLoadPayments": "Failed to load the payments",
+    "placeAFutureOrder": "Place a future order",
+    "available": "Available",
+    "opensSoon": "Opens Soon",
+    "closed": "Closed",
+    "closesSoon": "Closes Soon",
+    "giftCards": "Gift Cards",
+    "updatedNotificationsPreferences": "Updated Notifications Preferences!",
+    "receiveEmailOffers": "Receive emails offers and alerts",
+    "receiveTextOffers": "Receive text offers and alerts",
+    "smsConsentText": "I agree to receive auto-dialed text messages at the mobile phone number I entered above from and on behalf of Papa Johns, including marketing offers. Consent is not required and is not a condition for purchase. By checking this box, I am providing my digital signature.\n\nMessage and data rates may apply. 6 message per month. To opt out, text STOP to {smsShortCodeNumber} (confirmation will be sent); for help, text HELP to {smsShortCodeNumber}. Available only in the U.S.",
+    "@smsConsentText": {
+        "placeholders": {
+            "smsShortCodeNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "optInConfirmationMessage": "Upon save or resending, you will receive an opt-in confirmation to your phone. Please accept the confirmation to start receiving text offers and alerts. You will have 48 hours to confirm your opt-in. After 48 hours, you will need to request a new text confirmation to be opted in. Didn't receive one?",
+    "pushNotifications": "Push Notifications",
+    "offers": "Offers",
+    "rewardHistory": "Reward History",
+    "requestPoints": "Request Points",
+    "orderNow": "Order Now",
+    "orderNowToEarnMorePoints": "Order now to earn more points",
+    "rewardsFAQ": "Rewards FAQ",
+    "noOffersMessage": "You don't have any offers right now! Check back later!",
+    "noRewardActivityMessage": "No reward activity at this moment. Once you get points, you'll see the history in here.",
+    "earnOnPastOrder": "Earn on past order",
+    "enterReceiptCodeMessage": "Enter the 12-digit code from your receipt to claim your Rewards points.",
+    "viewAllDeals": "View all Deals",
+    "failedLoadRewardsPapaDough": "Failed load rewards Papa Dough",
+    "failedLoadRewardsOffers": "Failed load rewards Offers",
+    "failedLoadRewardsHistory": "Failed load rewards History",
+    "deleteAccount": "Delete Account",
+    "areYouSureWantDelete": "Are you sure you want to delete your account?",
+    "deleteDisclaimer": "By taking this action you WILL:\n- LOSE ALL accumulated Papa Dough\n- LOSE ALL Papa Rewards points \n- LOSE ALL offers & free rewards\n- LOSE ALL access to your order history\n \nTaking this action WILL NOT:\n- Delete your app \n- Delete all information about you from our systems (if applicable under regional privacy laws)\n \nPlease note that your account deletion request may take up to 45 days to complete",
+    "yesDeleteIt": "Yes, delete it",
+    "no": "No",
+    "cal": "cal",
+    "accountDeletion": "Account Deletion",
+    "redeemCode": "Redeem Code",
+    "more": "more",
+    "nutritionInformation": "Nutritional Information",
+    "allergenInformation": "Allergen Information",
+    "allergenGuide": "Allergen Guide",
+    "basedOnNonCustomizedProducts": "Based on non-customized products",
+    "additionalNutritionDetailsAllergenGuide": "Additional Nutrition Details & Allergen Guide",
+    "nutritionDetailsAllergenGuide": "Nutrition Details &\nAllergen Guide",
+    "caloriesADay": "2,000 calories a day is used for general nutrition advice, but calorie needs vary.",
+    "orderSize": "Order Size",
+    "servingSize": "Serving Size",
+    "caloriesFromFat": "Calories from Fat",
+    "cholesterol": "Cholesterol",
+    "dietaryFiber": "Dietary Fiber",
+    "itemSize": "Item Size",
+    "protein": "Protein",
+    "saturatedFat": "Saturated Fat",
+    "sodium": "Sodium",
+    "sugars": "Sugars",
+    "totalCalories": "Total Calories",
+    "totalCarbohydrate": "Total Carbohydrate",
+    "totalFat": "Total Fat",
+    "transFat": "Trans Fat",
+    "saveCardForNextTime": "Save this card for next time.",
+    "headsUp": "Heads Up",
+    "ok": "Ok",
+    "cancel": "Cancel",
+    "none": "None",
+    "menuError": "Error getting the menu for the store",
+    "dippingSauce": "Dipping Sauce",
+    "contactInformation": "Contact Information",
+    "birthday": "Birthday",
+    "updateEmail": "Update Email",
+    "updateEmailAddress": "Update email address",
+    "errorGettingOrders": "Error while trying to get last orders",
+    "january": "January",
+    "february": "February",
+    "march": "March",
+    "april": "April",
+    "may": "May",
+    "june": "June",
+    "july": "July",
+    "august": "August",
+    "september": "September",
+    "october": "October",
+    "november": "November",
+    "december": "December",
+    "pleaseEnterAValidFirstName": "Please enter a valid first name",
+    "pleaseEnterAValidLastName": "Please enter a valid last name",
+    "birthdayMonth": "Birthday / Month",
+    "day": "Day",
+    "pastOrder": "Past Order",
+    "storePhone": "Store Phone",
+    "reorder": "Reorder",
+    "reorderedItemsToTheOrder": "Added {numberOfItemsReordered, plural, =1 {{numberOfItemsReordered} item} other {{numberOfItemsReordered} items}} to My Order",
+    "@reorderedItemsToTheOrder": {
+        "description": "Number of items reordered",
+        "placeholders": {
+            "numberOfItemsReordered": {
+                "type": "int",
+                "example": "11"
+            }
+        }
+    },
+    "promoCode": "Promo Code",
+    "apply": "Apply",
+    "applied": "Applied",
+    "applyToOrder": "Apply to Order",
+    "createYourOwnPizza": "Create Your Own Pizza",
+    "earnEvenMore": "EARN EVEN MORE!",
+    "earnEvenMoreBannerText": "{customerFirstName}, you're getting ${papaDoughPoints} Papa Dough with this order! Add ${dollarsAmount} to your order to get an extra $2 in Papa Dough.",
+    "@earnEvenMoreBannerText": {
+        "description": "Message informing how many Papa Dough points will be earned.",
+        "placeholders": {
+            "customerFirstName": {
+                "type": "String",
+                "example": "John"
+            },
+            "papaDoughPoints": {
+                "type": "int",
+                "example": "2"
+            },
+            "dollarsAmount": {
+                "type": "int",
+                "example": "4"
+            }
+        }
+    },
+    "thisPurchaseWillEarn": "This purchase will earn you ${papaDoughPoints} in Papa Dough.",
+    "@thisPurchaseWillEarn": {
+        "description": "Message informing how many Papa Dough points will be earned.",
+        "placeholders": {
+            "papaDoughPoints": {
+                "type": "int",
+                "example": "2"
+            }
+        }
+    },
+    "addDollarsAmountToPurchase": "Add ${dollarsAmount} to your order to get an extra $2 in Papa Dough.",
+    "@addDollarsAmountToPurchase": {
+        "description": "Message informing how many dollars the customer needs to win another papa dough.",
+        "placeholders": {
+            "dollarsAmount": {
+                "type": "int",
+                "example": "4"
+            }
+        }
+    },
+    "congratsCustomer": "CONGRATS, {customerName}!",
+    "@congratsCustomer": {
+        "description": "Congratulations message to the customer",
+        "placeholders": {
+            "customerName": {
+                "type": "String",
+                "example": "John Doe"
+            }
+        }
+    },
+    "youAreSoClose": "YOU'RE SO CLOSE!",
+    "profile": "Profile",
+    "confirm": "Confirm",
+    "removeAllItemsConfirmation": "Do you want to remove all items from your cart?",
+    "youCouldEarnPointsForThisOrder": "You could Earn Points for This Order!",
+    "claimYourPointsBySigningUp": "Claim your points by signing up for Papa Rewards",
+    "signUp": "Sign Up",
+    "signIn": "Sign In",
+    "pleaseEnterAValidEmail": "Please enter a valid email",
+    "pleaseEnterAValidPassword": "Please enter a valid password. Must be between 8 - 25 characters and include 1 uppercase letter and 1 number.",
+    "orderingAgain": "Ordering Again?",
+    "previousOrderSubmitted": "We see you recently placed an order. Do you want to continue with this order?",
+    "items": "Items",
+    "checkout": "Checkout",
+    "ct": "ct",
+    "thanksForYourOrder": "Thanks for your order",
+    "loadingPapaTrackInfo": "Loading Papa Track information...",
+    "cardDeleted": "Card deleted",
+    "youHaveNoSavedPaymentsYet": "You have no saved payment methods. Add one for quicker checkout.",
+    "deleteCardTitle": "Are you sure you want to delete it?",
+    "deleteCardConfirmation": "Note: Any pending orders with this {brand} card ending in {lastFourDigits} will be cancelled.",
+    "@deleteCardConfirmation": {
+        "description": "Message informing the user about the card being deleted",
+        "placeholders": {
+            "brand": {
+                "type": "String",
+                "example": "Visa"
+            },
+            "lastFourDigits": {
+                "type": "String",
+                "example": "1234"
+            }
+        }
+    },
+    "promoPercentageOffYourOrder": "{value}% off your order",
+    "@promoPercentageOffYourOrder": {
+        "placeholders": {
+            "value": {
+                "type": "int"
+            }
+        }
+    },
+    "createAccountForFasterCheckout": "Create an account to earn Papa Rewards.",
+    "termsAndConditions": "Terms and Conditions",
+    "selectPayment": "Select Payment",
+    "payWithCash": "Pay with Cash",
+    "applyGiftCard": "Apply a Gift Card",
+    "papaTrack": "Papa Track",
+    "papaTrackYourOrder": "Papa Track Your Order",
+    "doorDelivery": "Door Delivery",
+    "inStore": "In Store",
+    "favorites": "Favorites",
+    "viewAll": "View all",
+    "enterNewPassword": "Enter New Password",
+    "emailHint": "email@email.com",
+    "youAreNowCreatingAnAccount": "You are now creating an account.",
+    "additionalTerms": "additional terms",
+    "andReadOur": "and read our",
+    "privacyPolicy": "Privacy Policy",
+    "iUnderstandAndAgreeTo": "I understand and agree to the",
+    "and": "and",
+    "noticeOfFinancialIncentive": "Notice of Financial Incentive",
+    "andThatMyInformation": "and that my information will be used as described here, the",
+    "noticeOfCollection": "Notice of Collection",
+    "andOur": "and our",
+    "privacyNotice": "Privacy Notice.*",
+    "myOrder": "My Order",
+    "selectOne": "Select One",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "estimatedOrderType": "Estimated {orderType}",
+    "@estimatedOrderType": {
+        "placeholders": {
+            "orderType": {
+                "type": "String",
+                "example": "Delivery"
+            }
+        }
+    },
+    "normal": "Normal",
+    "extra": "Extra",
+    "meats": "Meats",
+    "veggies": "Veggies",
+    "viewDetails": "View Details",
+    "quantity": "Quantity",
+    "favorited": "Favorited",
+    "rename": "Rename",
+    "makeGoTo": "Make GoTo",
+    "renameFavorite": "Rename Favorite",
+    "addFavorite": "Add Favorite",
+    "removeFavorite": "Remove Favorite",
+    "removeFavoriteDialogMessage": "Are you sure you want to remove this favorite?",
+    "addFavoriteDialogMessage": "What would you like to name your favorite?",
+    "requiredFavoriteNameField": "Missing favorite name.",
+    "goToFavoriteLabel": "Go-To",
+    "noFavoritesItemsMessage": "You haven’t added any favorite items yet. Tap the heart on a menu item screen to save it to your favorites for easy reordering.",
+    "noFavoritesOrdersMessage": "You don’t have any favorite orders saved yet. Name your favorites at the top of “My Order” to save them for easy reordering.",
+    "update": "Update",
+    "wouldYouLikeBiometricsAuth": "Would you like to sign in using your biometrics next time?",
+    "yes": "Yes",
+    "nSelectedItem": "{count, plural, =1 {{count} Selected item not showing} other {{count} Selected items not showing}}",
+    "@nSelectedItem": {
+        "description": "N selected items",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "10"
+            }
+        }
+    },
+    "maxNumberOfToppings": "Max number of toppings",
+    "youReachedMaxToppings": "You’ve reached the max toppings for this item. Please remove one to continue.",
+    "cheese": "Cheese",
+    "noCheese": "No Cheese",
+    "additionalCheeseToppings": "Additional Cheese Toppings",
+    "chooseEnvironment": "Choose Environment",
+    "whatsOnIt": "What's on it",
+    "removeChanges": "Remove Changes",
+    "removeChangesTitle": "Remove Changes?",
+    "removeChangesConfirmation": "This will remove all the toppings you added and will revert the pizza back to its base form. Do you want to continue?",
+    "removeSauceTitle": "Remove Sauce?",
+    "removeSauceConfirmation": "This will remove the base sauce from your pizza. Do you want to continue?",
+    "removeCheeseTitle": "Remove Cheese?",
+    "removeCheeseConfirmation": "This will remove the cheese from your pizza. Do you want to continue?",
+    "expireDoughMessage": "{expireDough} expires {expireDate}",
+    "@expireDoughMessage": {
+        "description": "Message indicating the amount of dough and its expiration date.",
+        "placeholders": {
+            "expireDough": {
+                "type": "String",
+                "example": "$5"
+            },
+            "expireDate": {
+                "type": "String",
+                "example": "12/31/2023"
+            }
+        }
+    },
+    "pointsToWinPapaDough": "{remainingPoints, plural, one{{remainingPoints} more point to get $2 in Papa Dough.} other{{remainingPoints} more points to get $2 in Papa Dough.}}",
+    "@pointsToWinPapaDough": {
+        "description": "Message indicating how many points are needed for the next reward.",
+        "placeholders": {
+            "remainingPoints": {
+                "type": "int",
+                "example": "5"
+            }
+        }
+    },
+    "failedToEditCartProduct": "Failed to edit cart product",
+    "info": "Info",
+    "bake": "Bake",
+    "utensils": "Utensils",
+    "pastOffers": "Past Offers",
+    "offerHistoryClaimedOn": "Offered on",
+    "inactiveOffer": "No longer active",
+    "offerHistory": "Offer History",
+    "noOfferHistory": "You have no events in your history",
+    "redeemed": "Redeemed",
+    "redeem": "Redeem",
+    "dealAppliedToCart": "Deal Applied to Cart!",
+    "promoCodeAppliedToCart": "Promo Code Applied to Cart!",
+    "loadMore": "Load More",
+    "wholeTopping": "Whole",
+    "leftTopping": "Left",
+    "rightTopping": "Right",
+    "side": "Side",
+    "utensil": "Utensil",
+    "hideDetails": "Hide details",
+    "showDetails": "Show details",
+    "mobilePhoneIsRequired": "Mobile Phone is required to enable",
+    "bySelectingThisOption": "By selecting this option some selections you’ve made will change:",
+    "papaDoughAmountApplied": "{amount} in Papa Dough has been applied.",
+    "@papaDoughAmountApplied": {
+        "placeholders": {
+            "amount": {
+                "type": "String"
+            }
+        }
+    },
+    "choosePapaDoughAmount": "Choose the amount below to apply your Papa Dough to this order",
+    "enterCustomPapaDoughAmount": "Enter custom amount",
+    "papaDoughAppliedToCart": "Papa Dough Applied to Cart!",
+    "papaDoughRemovedFromCart": "Your Papa Dough has been successfully returned to your wallet",
+    "or": "OR",
+    "resetPassword": "Reset Password",
+    "forgotYourPassword": "Forgot your password?",
+    "forgotPasswordText": "Happens all the time. Enter your email address and we'll send you a link to reset it.",
+    "weSentAnEmail": "We sent an email to {email}",
+    "@weSentAnEmail": {
+        "placeholders": {
+            "email": {
+                "type": "String"
+            }
+        }
+    },
+    "withALink": "with a link to create a new password.",
+    "checkSpamFolder": "Make sure to check your spam folder if you don't see it in your inbox. This may take up to 15 minutes.",
+    "sendRequest": "Send request",
+    "resendRequest": "Resend request",
+    "logInToPapaJohns": "Log in to Papa Johns",
+    "logInBiometrics": "Use biometrics to log in?",
+    "biometricsUnknownError": "Something went wrong while trying to authenticate with biometrics.",
+    "biometricsAuthTooManyAttemptsError": "Too many failed attempts. Biometric authentication is temporarily disabled. Please try again later or use another login method.",
+    "passcodeNotSetError": "Device passcode is not set. Please set up a passcode to use biometrics.",
+    "notEnrolledError": "No biometric data found. Please enroll your fingerprint or face ID in device settings.",
+    "otherOperatingSystemError": "Biometric authentication is not supported on this operating system.",
+    "permanentlyLockedOutError": "Biometric authentication is permanently locked. Use your device passcode to unlock it.",
+    "biometricOnlyNotSupportedError": "Biometric-only authentication is not supported on this platform. Please use an alternative method.",
+    "fingerprintLogin": "Fingerprint Login",
+    "biometricHint": "Touch the fingerprint sensor",
+    "biometricRequiredTitle": "Biometric Authentication Required",
+    "goToSettingsButton": "Go to Settings",
+    "goToSettingsDescription": "Enable biometric authentication in your device settings.",
+    "localizedFallbackTitle": "Use Passcode",
+    "undo": "Undo",
+    "exceedsOrderTotal": "Entry exceeds usable amount for this order",
+    "exceedsMaxPapaDough": "Entry exceeds max Papa Dough allowed",
+    "insufficientPapaDough": "Insufficient Papa Dough",
+    "passwordsMustMatch": "Passwords must match",
+    "creditCardSecurityCode": "Credit Card Security Code",
+    "securityCode": "Security Code",
+    "next": "Next",
+    "failedLoadCards": "Failed to load your cards.",
+    "paymentTypeNotAccepted": "The payment type is not supported on this store.",
+    "earn": "Earn",
+    "andRedeemAnyMenuItem": "and redeem towards any menu item.",
+    "failedLoadDeals": "Failed to load the deals.",
+    "youNeedUpdateApp": "You Knead an Update",
+    "updateAppDisclaimer": "We've made some updates to serve you better. To keep your app experience hot and fresh, you'll need to update to the latest version.",
+    "updateNow": "Update Now",
+    "view": "View",
+    "selectYourOrderType": "Select your order type",
+    "youAreFewTapsAway": "You're only a few taps away from",
+    "betterIngredientsBetterPizza": "Better Ingredients. Better Pizza.®",
+    "skipAndOrder": "Skip and Order",
+    "thisAreaIsUnderConstruction": "This area is still under construction. We're working hard to bring you new features soon. Thanks for your patience!",
+    "mobilePhoneNumber": "Mobile Phone Number",
+    "see": "See",
+    "accountCreated": "Account Created",
+    "duplicatePhoneNumberIssue": "There was an issue saving your mobile phone number. Please go to the Contact information section of the Account screen to update.",
+    "special": "Special",
+    "store": "Store",
+    "time": "Time",
+    "addToOrderMinToppings": "Add to order ({minToppings} top min.)",
+    "@addToOrderMinToppings": {
+        "placeholders": {
+            "minToppings": {
+                "type": "int",
+                "example": "2"
+            }
+        }
+    },
+    "chooseAtLeastXToppings": "Choose at least {minToppings} toppings before adding to cart",
+    "@chooseAtLeastXToppings": {
+        "placeholders": {
+            "minToppings": {
+                "type": "int",
+                "example": "2"
+            }
+        }
+    },
+    "promos": "Promos",
+    "deliveryTipCallout": "Any delivery fee charged is not a tip for the delivery driver. Please reward your driver with a tip for the outstanding service.",
+    "expiredCard": "Expired",
+    "half": "Half",
+    "cardEnding": "Card ending",
+    "signUpForPapaRewards": "Sign up for Papa Rewards®",
+    "dontForgetTip": "Don't forget a tip!",
+    "tipAmountError": "The tip amount cannot exceed the order amount. Please update the tip amount.",
+    "invalidTipValue": "Please enter a valid tip amount",
+    "earnFreePizzaFasterAndSignUp": "Earn free pizza faster than ever with Papa Rewards. Sign up to start earning Papa Dough® to redeem toward any menu item.",
+    "earnFreePizzaFaster": "Earn Papa Dough faster than ever, and redeem it toward any menu item.",
+    "pizzaEqualsPapaDoughTitle": "Pizza = Papa Dough",
+    "pizzaEqualsPapaDoughDescription": "Every $15 dollars spent earns you $2 Papa Dough to use toward FREE pizza, sides, desserts and more.",
+    "exclusiveDealsTitle": "Exclusive Deals",
+    "exclusiveDealsDescription": "Enjoy members-only discounts and special surprises.",
+    "birthdayFreebieTitle": "Birthday Freebie",
+    "birthdayFreebiesDescription": "Celebrate your birthday with a free dessert on us!",
+    "firstDibsTitle": "First Dibs",
+    "firstDibsDescription": "Try our latest creations before anyone else.",
+    "miles": "miles",
+    "carryoutOpensSoon": "Carryout opens soon - {time}",
+    "@carryoutOpensSoon": {
+        "placeholders": {
+            "time": {
+                "type": "String",
+                "example": "10:00 AM"
+            }
+        }
+    },
+    "maxReplacementsReached": "Only {count} specialty toppings can be removed.",
+    "@maxReplacementsReached": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "confirmYourAccount": "Confirm Your Account",
+    "signInToUseCash": "Please sign in to select Cash as a payment method",
+    "itemsAdded": "{numberOfItems, plural, =1 { Item} other { Items}} added",
+    "@itemsAdded": {
+        "description": "Number of items added",
+        "placeholders": {
+            "numberOfItems": {
+                "type": "int",
+                "example": "1"
+            }
+        }
+    },
+    "item": "Item",
+    "itemAddedToCart": "Item added to cart",
+    "completeYourOrder": "Complete your order",
+    "specialNotSupportedForOrderType": "This special is only available for {orderType} ordering. Please select a different one, or switch to {orderType}.",
+    "@specialNotSupportedForOrderType": {
+        "placeholders": {
+            "orderType": {
+                "type": "String",
+                "example": "Delivery"
+            }
+        }
+    },
+    "addDealToCart": "Add deal to cart",
+    "buildMyDeal": "Build my deal",
+    "redemptionProcessingMessage": "Redemption Processing.\nPoint balances refresh overnight",
+    "goBack": "Go Back",
+    "exit": "Exit",
+    "doYouWantToExitApp": "Do you want to exit the app?",
+    "reorderAll": "Reorder All",
+    "carryoutOrder": "Carryout Order",
+    "deliveryTo": "Delivery To",
+    "deliveryFrom": "Delivery From",
+    "applySpecialOffer": "Apply Special Offer",
+    "selectYourItem": "Select your item",
+    "selectYourNextItem": "Select your next item",
+    "selectYourItemInCategory": "Select your {category}.",
+    "@selectYourItemInCategory": {
+        "placeholders": {
+            "category": {
+                "type": "String",
+                "example": "pizza"
+            }
+        }
+    },
+    "ordinal": "{position, select, 1{first} 2{second} 3{third} 4{fourth} 5{fifth} 6{sixth} 7{seventh} 8{eighth} 9{ninth} 10{tenth} 11{eleventh} 12{twelfth} 13{thirteenth} 14{fourteenth} 15{fifteenth} 16{sixteenth} 17{seventeenth} 18{eighteenth} 19{nineteenth} 20{twentieth} other{#th}}",
+    "@ordinal": {
+        "description": "Ordinal position from 1 to 20",
+        "placeholders": {
+            "position": {
+                "type": "String",
+                "example": "1"
+            }
+        }
+    },
+    "selectYourOrdinalPositionItem": "Select your {position} item.",
+    "@selectYourOrdinalPositionItem": {
+        "placeholders": {
+            "position": {
+                "type": "String",
+                "example": "first"
+            }
+        }
+    },
+    "selectedComplimentarySides": "Selected {added} of {required}",
+    "@selectedComplimentarySides": {
+        "placeholders": {
+            "added": {
+                "type": "int",
+                "example": "1"
+            },
+            "required": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "yourSauceSelectionChanged": "Your sauce selections were adjusted due to the size change",
+    "temporaryUnavailable": "Temporarily Unavailable",
+    "seeYouSoon": "See you soon!",
+    "seeYouSoonUser": "See you soon, {userName}!",
+    "@seeYouSoonUser": {
+        "placeholders": {
+            "userName": {
+                "type": "String"
+            }
+        }
+    },
+    "yourCarryoutOrderIsProcessing": "Your carryout order is processing!",
+    "yourDeliveryOrderIsProcessing": "Your delivery order is processing!",
+    "checkYourConfirmationEmail": "Check your confirmation email for your estimated order ready time.",
+    "storeInformation": "Store information",
+    "storeDataNotAvailable": "Store data isn't available at the moment. Please check back shortly.",
+    "orderConfirmation": "Order confirmation",
+    "customerService": "Customer Service",
+    "termsOfUse": "Terms of Use",
+    "legalesePapaTrack": "Papa Track is provided purely for entertainment purposes. Papa John’s does not guarantee the accuracy of Papa Track and disclaims all warranties, express or implied. All Papa John’s delivery drivers will operate their vehicles in a safe and professional manner while working for Papa John’s and will abide by all applicable local, state and federal laws, rules, and regulations. The primary responsibility of a delivery driver is the safe and legal operation of their delivery vehicle while",
+    "making": "Making",
+    "baking": "Baking",
+    "preparing": "Preparing",
+    "ready": "Ready",
+    "delivered": "Delivered",
+    "mapLoadingError": "Something went wrong while loading the map.",
+    "unknown": "Unknown",
+    "discardDeal": "Discard Deal",
+    "wouldYouLikeToLeave": "Would you like to leave this deal and discard your progress?",
+    "leaveDeal": "Leave Deal",
+    "onlineOrderingAvailable": "Online ordering Available",
+    "itemCountLabel": "{numberOfItems, plural, =1 {Item} other {Items}}",
+    "@itemCountLabel": {
+        "placeholders": {
+            "numberOfItems": {
+                "type": "int"
+            }
+        }
+    },
+    "addToDealAndNextItem": "Add to deal & select next item",
+    "knowYourZipCode": "Know your Zip Code?",
+    "knowYourPostalCode": "Know your Postal Code?",
+    "dontKnowYourZipCode": "Don't know your Zip Code?",
+    "dontKnowYourPostalCode": "Don't know your Postal Code?",
+    "selectState": "Select State",
+    "selectProvince": "Select Province",
+    "pastOrders": "Past Orders",
+    "previousOrdersFromLastDays": "Your previous orders from the last 90 days",
+    "rewardPoints": "Reward Points",
+    "pointsAwardedDisclaimer": "Points are awarded within 24 hours following your order completion",
+    "viewRewards": "View Rewards",
+    "crossSellAddedToCartAlert": " has been added to cart.",
+    "upSellAddedToCartAlert": "Upgrade added to pizza.",
+    "upSellPriceDescription": " /More",
+    "cityRequired": "City is required",
+    "failedToEditCartDeal": "Failed to edit cart deal",
+    "optional": "Optional",
+    "itemSuccessfullyAdded": "Item successfully added.",
+    "includesDeals": "Includes deals, promo codes, coupons and Papa Dough redeemed at checkout.",
+    "deal": "Deal",
+    "deliveryFee": "Delivery Fee",
+    "orderTotalDue": "Order Total Due",
+    "totalSavings": "Total Savings",
+    "totalBeforeDiscounts": "Total Before Discounts",
+    "free": "Free",
+    "orderItAgain": "Order it Again",
+    "myDeals": "My Deals",
+    "limitedTime": "Limited Time",
+    "dealAvailable": "Deal Available",
+    "autoSelectStore": "Auto Select Store",
+    "creditDebitCartPayment": "Credit/Debit Cart Payment",
+    "asap": "asap",
+    "at": "at",
+    "tryAgain": "Try Again",
+    "planAheadOrder": "Plan-Ahead Order",
+    "whenLikeToPlaceOrder": "When would you like to place your order?",
+    "selectDate": "Select Date",
+    "timesBelowTimezone": "Times below reflect local store time: {timeZone}!",
+    "@timesBelowTimezone": {
+        "placeholders": {
+            "timeZone": {
+                "type": "String"
+            }
+        }
+    },
+    "planAheadCarryoutTitle": "Carryout Time",
+    "planAheadDeliveryTitle": "Delivery Time",
+    "planAheadQuestion": "When would you like your order?",
+    "planAheadAsapTitle": "asap",
+    "planAheadAsapSubtitle": "As soon as possible",
+    "planAheadDayAndTime": "Day & Time",
+    "doorDeliveryName": "Door Delivery",
+    "doorDeliverySubtitle": "Driver will hand the order directly to you.",
+    "leaveAtTheDoorName": "Leave at my door",
+    "leaveAtTheDoorSubtitle": "No Contact Delivery allows us to delivery with no person contact. Driver will leave the order at your door, protected by a barrier from the ground, knock, step back a safe distance and wait for you to pick it up. Since this is no contact please consider pre-tipping prior to check out.",
+    "storeClosed": "Store Closed",
+    "deliveryOptions": "Delivery Options",
+    "driverInstructions": "Driver Instructions",
+    "originServer": "Origin Server",
+    "cancelled": "Cancelled",
+    "orderHasBeenCancelled": "Order #{orderNumber} has been cancelled",
+    "@orderHasBeenCancelled": {
+        "placeholders": {
+            "orderNumber": {
+                "type": "int"
+            }
+        }
+    },
+    "pleaseContact": "Please contact",
+    "customerSupport": "Customer Support",
+    "withAnyQuestions": "with any questions",
+    "selectTime": "Select a time",
+    "planAheadStoreOpensToday": "Opens Today at {openTime}",
+    "@planAheadStoreOpensToday": {
+        "placeholders": {
+            "openTime": {
+                "type": "String"
+            }
+        }
+    },
+    "planAheadStoreOpensTomorrow": "Opens Tomorrow at {openTime}",
+    "@planAheadStoreOpensTomorrow": {
+        "placeholders": {
+            "openTime": {
+                "type": "String"
+            }
+        }
+    },
+    "minItemCountLabel": "{numberOfItems, plural, =1 {{numberOfItems} Item min.} other {{numberOfItems} Items min.}}",
+    "@minItemCountLabel": {
+        "placeholders": {
+            "numberOfItems": {
+                "type": "int"
+            }
+        }
+    },
+    "onItsWay": "On It's Way",
+    "pickedUp": "Picked Up",
+    "storeInfoCarryoutFrom": "Carryout from:",
+    "storeInfoDeliveryFrom": "Delivery from:",
+    "selectNewTime": "Select a new time",
+    "selectValidTime": "Please select a valid date and time to continue with your order",
+    "pleaseUpdatePaoTime": "Please update your {orderType} date and time to continue, based on the current payment type",
+    "@pleaseUpdatePaoTime": {
+        "placeholders": {
+            "orderType": {
+                "type": "String"
+            }
+        }
+    },
+    "placeOrderWithinSameDay": "Place orders within the same business day.",
+    "placeOrderUpToDays": "Place {paymentMethod} orders up to {numberOfDays, plural, =1 {{numberOfDays} day} other {{numberOfDays} days}} in advance.",
+    "@placeOrderUpToDays": {
+        "placeholders": {
+            "paymentMethod": {
+                "type": "String"
+            },
+            "numberOfDays": {
+                "type": "int"
+            }
+        }
+    },
+    "availableTimesPerTimeZone": "Available times are based on local store time: {timeZone}",
+    "@availableTimesPerTimeZone": {
+        "placeholders": {
+            "timeZone": {
+                "type": "String"
+            }
+        }
+    },
+    "dealTotal": "Deal Total",
+    "removeDeal": "Remove Deal",
+    "addedToOrder": "Added to order",
+    "replaceOfferAlertTitle": "Limit one Offer per order",
+    "replaceOfferAlertMessage": "Would you like to replace the Offer you currently have in Cart?",
+    "errorProcessingPaypalPayment": "Error while processing PayPal payment",
+    "errorProcessingVenmoPayment": "Error while processing Venmo payment",
+    "errorProcessingApplePayPayment": "Error while processing Apple Pay payment",
+    "errorProcessingGooglePayPayment": "Error while processing Google Pay payment",
+    "arrivingSoon": "Arriving Soon",
+    "thanksUserName": "Thanks, {userName}!",
+    "@thanksUserName": {
+        "placeholders": {
+            "userName": {
+                "type": "String"
+            }
+        }
+    },
+    "today": "Today",
+    "outOfDeliveryArea": "The address you selected is outside our delivery service area. To continue, please choose a carryout location",
+    "setupApplePay": "Set up Apple Pay",
+    "addItems": "{count, plural, =0 {No items} =1 {Add ({count}) item} other {Add ({count}) items}}",
+    "@addItems": {
+        "description": "Add Items",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "removedItemsFromTheOrder": "Removed {numberOfItemsRemoved, plural, =1 {{numberOfItemsRemoved} item} other {{numberOfItemsRemoved} items}} from My Order",
+    "@removedItemsFromTheOrder": {
+        "description": "Number of items removed",
+        "placeholders": {
+            "numberOfItemsRemoved": {
+                "type": "int",
+                "example": "11"
+            }
+        }
+    },
+    "yourOrderDeliveredDoordash": "Your order is being delivered by doordash.",
+    "toEnsureASeamlessExperience": "To ensure a seamless and transparent ordering experience for our customers, we have partnered with DoorDash as our fulfillment provider. By leveraging DoorDash’s extensive delivery network, we can efficiently process and deliver more orders directly from our native channel. This partnership enables us to meet our customers' needs more effectively while maintaining the quality and reliability they expect.",
+    "trackYourDeliveryWithDoordash": "Track your Delivery with DoorDash",
+    "storeNotAvailableErrorMessage": "Your store may not be open at this time or the location you entered is not close enough for carryout or delivery.",
+    "storeClosedPlanAheadDisclaimer": "This store is currently closed, but you can schedule a plan-ahead order",
+    "passwordsDoNotMatch": "Passwords do not match",
+    "switchToOrderType": "Switch to {orderType}",
+    "@switchToOrderType": {
+        "placeholders": {
+            "orderType": {
+                "type": "String"
+            }
+        }
+    },
+    "dealNotFound": "Sorry, the deal you selected isn't available for this store.",
+    "deliveryInstructionsHint": "e.g. Second building on the left",
+    "ourDriversMessage": "Our drivers do their best to make sure your food arrives fresh & fast. We appreciate you appreciating them.",
+    "placeOrderWithTip": "Place Order with {amount} tip",
+    "placeOrderWithNoTip": "Place Order with no tip",
+    "enterCustomAddress": "Enter Custom Address",
+    "noInternetConnection": "No internet connection",
+    "havingTroubleConnection": "Having trouble?\nJust connect to Wi-Fi\nor use your data plan\n to keep ordering.",
+    "callStoreToOrder": "Otherwise, you’ll need to call the store to order.",
+    "relaunchAppAgain": "Relaunch App Again",
+    "yourCartHasBeenUpdated": "Your cart has been updated",
+    "invalidStoreStatusError": "The store selected is unavailable at the present time. Please select another store or change your order type.",
+    "favoriteUnavailableInSelectedStore": "This item is not available at your selected store.",
+    "itemUnavailable": "Item unavailable",
+    "cartModified": "Cart modified",
+    "retry": "Retry",
+    "nutritionalInformationUnavailable": "Nutritional information isn’t available at this time.",
+    "noNutritionalInformation": "No nutritional information available for this item.",
+    "noCartError": "The current cart is invalid.",
+    "stateNotSelectedErrorMessage": "Please select a state.",
+    "noFavoriteErrorMessage": "No favorite found.",
+    "missingGuestInformationErrorMessage": "Missing guest information.",
+    "missingCardInformationErrorMessage": "Missing card information.",
+    "customerRewards": "{customerName}'s Rewards",
+    "@customerRewards": {
+        "placeholders": {
+            "customerName": {
+                "type": "String"
+            }
+        }
+    },
+    "makeAPurchaseNowToStartEarning": "Make a purchase now to start earning",
+    "includePointsTooltipMessage": "Includes points earned for this purchase. Rewards deposited 24 hours following order completion.",
+    "rewardsDepositedTooltipMessage": "Rewards deposited 24 hours following order completion.",
+    "startYourOrder": "Start your order",
+    "storeClosedPlanAheadNotAllowed": "The store you have selected is now closed and does not allow future day ordering. Please select another store.",
+    "switchStore": "Switch store",
+    "startEarningPapaDough": "Start earning Papa Dough® to redeem toward any menu item.",
+    "somethingUnexpectedHappened": "Something unexpected happened, please try again or contact support.",
+    "specialCharactersAndNumbersNotAllowed": "Special characters and numbers are not allowed",
+    "youReachedTheMaximumNumberOfSavedCards": "You reached the maximum number of saved cards. Please delete a card to add a new one.",
+    "createAccountSmsConsentForCA": "Canada residents\n\nBy entering my mobile number to receive Papa Johns latest rewards and offers, I consent to receiving future auto-dialed promotional text messages containing marketing offers from Papa Johns or its third-party service provider, Braze. Consent is not required and is not a condition for purchase. You may withdraw your consent at any time. To opt out, text STOP to {smsShortCodeNumber} (confirmation will be sent) to unsubscribe. By checking this box, I am providing my digital signature. Standard message and data rates may apply. 6 messages per month. For help, text HELP to {smsShortCodeNumber}.",
+    "@createAccountSmsConsentForCA": {
+        "placeholders": {
+            "smsShortCodeNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "canadaSMSMoreInformation": "For more information, visit our Mobile Terms",
+    "canadaSMSContactLinkIntro": "If you have any questions, you may contact us here:",
+    "canadaSMSContactLink": "contact us",
+    "papaSizeWithPrice": "Make it {sizeName} + {price}",
+    "@papaSizeWithPrice": {
+    "placeholders": {
+      "sizeName": {
+        "example": "Large",
+        "type": "String"
+      },
+      "price": {
+        "example": "$19.99",
+        "type": "String"
+      }
+    }
+  },
+    "wontBeMovedToCart": "Won’t be moved to cart",
+    "canadaSMSContactLink": "contact us",
+    "giftCardPaymentsUnavailable": "Gift card payments are currently unavailable online.",
+    "pleaseCallStoreGiftCard": "Please call store #",
+    "toPlaceYourOrderWithAGiftCard":"to place your order with a gift card."
+}

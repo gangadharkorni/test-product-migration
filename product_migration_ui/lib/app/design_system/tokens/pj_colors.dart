@@ -1,0 +1,56 @@
+import 'package:flutter/material.dart';
+
+enum PJColors {
+  scaffoldBackgroundColor(Color(0xFFF9F9F9), Color(0xFF10140F)),
+  dialogBackgroundColor(Color(0xFFF7F7F7), Color(0xFF10140F)),
+  primary(Color(0xFF2D5D2A), Color(0xFFCFEB0C)),
+  surfaceTint(Color(0xFF5DAE58), Color(0xFFCFEB0C)),
+  onPrimary(Color(0xFFFFFFFF), Color(0xFF0D380E)),
+  primaryContainer(Color(0xFF586169), Color(0xFF255023)),
+  onPrimaryContainer(Color(0xFFABD5AA), Color(0xFFBDF0B3)),
+  secondary(Color(0xFF192128), Color(0xFFBACCB3)),
+  onSecondary(Color(0xFFFFFFFF), Color(0xFF263423)),
+  secondaryContainer(Color(0xFFCBE6CB), Color(0xFF3C4B38)),
+  onSecondaryContainer(Color(0xFF192128), Color(0xFFD6E8CE)),
+  tertiary(Color(0xFFB3BDC6), Color(0xFFA0CFD3)),
+  onTertiary(Color(0xFFFFFFFF), Color(0xFF00363B)),
+  tertiaryContainer(Color(0xFFCBE6CB), Color(0xFF1E4D52)),
+  onTertiaryContainer(Color(0xFF192128), Color(0xFFBCEBF0)),
+  error(Color(0xFFE60000), Color(0xFFFFB4AB)),
+  onError(Color(0xFFFFFFFF), Color(0xFF690005)),
+  errorContainer(Color(0xFFCE0000), Color(0xFF93000A)),
+  onErrorContainer(Color(0xFFECF6FF), Color(0xFFFFDAD6)),
+  surface(Color(0xFFFFFFFF), Color(0xFF10140F)),
+  onSurface(Color(0xFF192128), Color(0xFFE0E4DA)),
+  onSurfaceVariant(Color(0xFF000000), Color(0xFFC2C8BC)),
+  outline(Color(0xFF6C757D), Color(0xFF8C9388)),
+  outlineVariant(Color(0xFFD6E0E9), Color(0xFF42493F)),
+  shadow(Color(0xFF000000), Color(0xFF000000)),
+  scrim(Color(0xFF000000), Color(0xFF000000)),
+  inverseSurface(Color(0xFF3A4249), Color(0xFFE0E4DA)),
+  inversePrimary(Color(0xFFABD5AA), Color(0xFF2D5D2A)),
+  primaryFixed(Color(0xFF8BC689), Color(0xFF5DAE58)),
+  onPrimaryFixed(Color(0xFF192128), Color(0xFFFFFFFF)),
+  primaryFixedDim(Color(0xFF8BC689), Color(0xFFA2D398)),
+  onPrimaryFixedVariant(Color(0xFF3F7C3B), Color(0xFF255023)),
+  secondaryFixed(Color(0xFFABD5AA), Color(0xFFD6E8CE)),
+  onSecondaryFixed(Color(0xFFCBE6CB), Color(0xFF111F0F)),
+  secondaryFixedDim(Color(0xFFE5EFF8), Color(0xFFBACCB3)),
+  onSecondaryFixedVariant(Color(0xFF3A4249), Color(0xFF3C4B38)),
+  tertiaryFixed(Color(0xFFCBE6CB), Color(0xFFBCEBF0)),
+  onTertiaryFixed(Color(0xFF192128), Color(0xFF002022)),
+  tertiaryFixedDim(Color(0xFFABD5AA), Color(0xFFA0CFD3)),
+  onTertiaryFixedVariant(Color(0xFF2D5D2A), Color(0xFF1E4D52)),
+  surfaceDim(Color(0xFFE5EFF8), Color(0xFF10140F)),
+  surfaceBright(Color(0xFFECF6FF), Color(0xFF363A34)),
+  surfaceContainerLowest(Color(0xFFFFFFFF), Color(0xFF0B0F0A)),
+  surfaceContainerLow(Color(0xFFFFFFFF), Color(0xFF191D17)),
+  surfaceContainer(Color(0xFFE5EFF8), Color(0xFF1D211B)),
+  surfaceContainerHigh(Color(0xFFD6E0E9), Color(0xFF272B25)),
+  surfaceContainerHighest(Color(0xFFB3BDC6), Color(0xFF323630));
+
+  const PJColors(this.lightColor, this.darkColor);
+
+  final Color lightColor;
+  final Color darkColor;
+}

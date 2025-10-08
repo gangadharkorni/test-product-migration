@@ -1,0 +1,11 @@
+{
+    "isDebug": false,
+    "baseUrl": "https://www.papajohns.com",
+    "basicAuth": "",
+    "basicMappingAuth": "",
+    "appDynamicsAppKey": "AD-AAB-ADY-VHS",
+    "appDynamicsCollectorURL": "https://col.eum-appdynamics.com",
+    "appDynamicsScreenshotURL": "https://image.eum-appdynamics.com",
+    "googlePayPublicKey": "BBODhQpXuYVqacd5ucqljtzCPSpiiTRxrdcMn1nxuqp0riAqnpxmVCgIbo0Q5Z8uhN5EKdXWgd7nha0cIMwsUIo=",
+    "applePayMerchantIdentifier": "merchant.com.papajohns.ios"
+}
