@@ -1,27 +1,28 @@
 pipeline {
-   agent any
- 
-   tools {
-       maven 'M3'
-   }
- 
-       stage('Test') {
-           steps {
-               echo "test"
-                 bat 'mvn clean install -DskipTests'
-           }
-       }
- 
-       stage('Build Docker Image') {
-           steps {
-               echo "Building Image"
-               //bat 'docker build -t myapp:latest .'
-           }
-       }
- 
-       stage('Deploy (Print only in local)') {
-           steps {
-               echo 'Deploy stage would go here'
-           }
-       }
-   }
+    agent any
+    tools {
+        maven 'M3'
+    }
+    stages {
+        stage('Build') {
+            steps {
+                bat '"${tool "M3"}\\bin\\mvn" clean package -DskipTests'
+            }
+        }
+        stage('Test') {
+            steps {
+                bat '"${tool "M3"}\\bin\\mvn" test'
+            }
+        }
+        stage('Build Docker Image') {
+            steps {
+                // docker build commands
+            }
+        }
+        stage('Deploy (Print only in local)') {
+            steps {
+                echo 'Deploying...'
+            }
+        }
+    }
+}
