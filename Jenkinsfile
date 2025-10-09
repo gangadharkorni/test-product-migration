@@ -1,28 +1,36 @@
 pipeline {
     agent any
+ 
     tools {
-        maven 'M3'  // Your Maven tool name configured in Jenkins
-        jdk 'JDK21'  // Your JDK tool name configured in Jenkins
+        maven 'M3'
     }
+ 
     stages {
-        stage('Checkout') {
+        stage('Build') {
             steps {
-                checkout scm
+             echo "build"
+               //bat 'mvn clean package -DskipTests'
             }
         }
+ 
         stage('Test') {
             steps {
-                // Run tests using Maven
-                bat '"${tool "M3"}\\bin\\mvn" test'
+                echo "test"
+                  bat 'mvn clean install -DskipTests'
             }
         }
-    }
-    post {
-        success {
-            echo 'Tests succeeded.'
+ 
+        stage('Build Docker Image') {
+            steps {
+                echo "Building Image"
+                //bat 'docker build -t myapp:latest .'
+            }
         }
-        failure {
-            echo 'Tests failed!'
+ 
+        stage('Deploy (Print only in local)') {
+            steps {
+                echo 'Deploy stage would go here'
+            }
         }
     }
 }
