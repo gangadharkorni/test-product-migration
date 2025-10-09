@@ -2,7 +2,7 @@ pipeline {
     agent any
     tools {
         maven 'M3'  // Your Maven tool name configured in Jenkins
-        jdk 'JDK11'  // Your JDK tool name configured in Jenkins
+        jdk 'JDK21'  // Your JDK tool name configured in Jenkins
     }
     stages {
         stage('Checkout') {
